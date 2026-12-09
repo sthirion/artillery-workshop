@@ -76,3 +76,7 @@ https://www.artillery.io/docs/guides/guides/test-script-reference
 https://www.artillery.io/docs/guides/guides/http-reference
 
 https://github.com/artilleryio/artillery
+
+## License
+
+[MIT](LICENSE)
